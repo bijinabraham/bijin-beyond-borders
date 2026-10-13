@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from "next";
+import Script from "next/script";
 import { Josefin_Sans, Nunito_Sans } from "next/font/google";
 import Nav from "@/components/Nav";
 import SmoothScroll from "@/components/SmoothScroll";
@@ -49,6 +50,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Nav />
           {children}
         </SmoothScroll>
+        {/* Cloudflare Web Analytics — privacy-friendly, no cookies, no banner. */}
+        <Script
+          strategy="afterInteractive"
+          src="https://static.cloudflareinsights.com/beacon.min.js"
+          data-cf-beacon='{"token": "55a182867e5848f6a710091450c4f60a"}'
+        />
       </body>
     </html>
   );
