@@ -19,7 +19,7 @@ const adventures = [
   { name: "Ski",      tag: "Mountain",      seed: "ski-mountain" },
   { name: "Surf",     tag: "Ocean",         seed: "ocean-surf"   },
   { name: "Snorkel",  tag: "Underwater",    seed: "snorkel-reef" },
-  { name: "Skydive",  tag: "Soon",          seed: "sky-freefall" },
+  { name: "Skydive",  tag: "Freefall",      seed: "sky-freefall" },
   { name: "Scuba",    tag: "Soon",          seed: "scuba-deep"   },
 ];
 

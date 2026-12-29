@@ -10,7 +10,7 @@ const activities = [
   { name: "Ski",     tag: "On the mountain",     seed: "ski-mountain", horizon: false },
   { name: "Surf",    tag: "In the water",        seed: "ocean-surf",   horizon: false },
   { name: "Snorkel", tag: "Beneath the surface", seed: "snorkel-reef", horizon: false },
-  { name: "Skydive", tag: "Coming soon",         seed: "sky-freefall", horizon: true  },
+  { name: "Skydive", tag: "Above the clouds",    seed: "sky-freefall", horizon: false },
   { name: "Scuba",   tag: "Coming soon",         seed: "scuba-deep",   horizon: true  },
 ];
 
