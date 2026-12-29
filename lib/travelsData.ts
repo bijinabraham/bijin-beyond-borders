@@ -1071,7 +1071,18 @@ export const destinations: Record<string, Destination> = {
       "Bangkok.",
     ],
     highlights: [],
-    gallerySeed: "bangkok", nextSlug: "tokyo-2025", nextName: "Tokyo",
+    gallerySeed: "bangkok", nextSlug: "kuala-lumpur", nextName: "Kuala Lumpur",
+  },
+
+  "kuala-lumpur": {
+    slug: "kuala-lumpur", name: "Kuala Lumpur", country: "Malaysia", region: "Federal Territory",
+    lat: 3.1390, lng: 101.6869, visitDate: "December 2026", duration: "Dec 2026",
+    heroSeed: "kuala-lumpur-hero",
+    story: [
+      "Kuala Lumpur.",
+    ],
+    highlights: [],
+    gallerySeed: "kuala-lumpur", nextSlug: "tokyo-2025", nextName: "Tokyo",
   },
 };
 
@@ -1111,4 +1122,6 @@ export const allCitySlugs: string[] = [
   "hong-kong",
   // Thailand
   "bangkok",
+  // Malaysia
+  "kuala-lumpur",
 ];

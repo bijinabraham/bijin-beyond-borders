@@ -42,6 +42,12 @@ const byCountry = [
     ],
   },
   {
+    country: "Malaysia", region: "Asia", count: 1, countryCount: 1,
+    cities: [
+      { name: "Kuala Lumpur (Dec 2026)", slug: "kuala-lumpur", seed: "kuala-lumpur-my" },
+    ],
+  },
+  {
     country: "United States", region: "North America", count: 27, countryCount: 1,
     cities: [
       { name: "San Francisco (2024)",   slug: "san-francisco",       seed: "sf-us"         },
@@ -271,6 +277,12 @@ const byTrip = [
     title: "Bangkok",
     cities: ["Bangkok"],
     seed: "bangkok-th", slug: "bangkok",
+  },
+  {
+    year: "2026", season: "December", country: "Malaysia",
+    title: "Kuala Lumpur",
+    cities: ["Kuala Lumpur"],
+    seed: "kuala-lumpur-my", slug: "kuala-lumpur",
   },
 ];
 

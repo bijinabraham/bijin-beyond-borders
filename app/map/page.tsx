@@ -61,6 +61,12 @@ const visitedByRegion = [
     ],
   },
   {
+    country: "Malaysia",
+    cities: [
+      { name: "Kuala Lumpur",   lat:   3.1390, lng:  101.6869 },
+    ],
+  },
+  {
     country: "Canada",
     cities: [
       { name: "Toronto",        lat:  43.6532, lng:  -79.3832 },
@@ -232,6 +238,7 @@ const VISITED_IDS = new Set([
   276,  // Germany
   356,  // India
   764,  // Thailand
+  458,  // Malaysia
 ]);
 
 // Flag collection  -  excludes Hawaii (part of USA)
@@ -240,6 +247,7 @@ const countryFlags = [
   { name: "India",                flag: "🇮🇳" },
   { name: "Hong Kong",            flag: "🇭🇰" },
   { name: "Thailand",             flag: "🇹🇭" },
+  { name: "Malaysia",             flag: "🇲🇾" },
   { name: "United States",        flag: "🇺🇸" },
   { name: "Canada",               flag: "🇨🇦" },
   { name: "Mexico",               flag: "🇲🇽" },
@@ -257,7 +265,7 @@ const countryFlags = [
 
 // Countries for sidebar display (grouped by region)
 const countriesByRegion = [
-  { region: "Asia",          countries: ["Japan", "India", "Hong Kong", "Thailand"] },
+  { region: "Asia",          countries: ["Japan", "India", "Hong Kong", "Thailand", "Malaysia"] },
   { region: "North America", countries: ["United States", "Canada", "Mexico"] },
   { region: "Europe",        countries: ["United Kingdom", "Ireland", "Germany", "Spain", "Italy", "Switzerland", "Netherlands", "Vatican City"] },
   { region: "South America", countries: ["Brazil"] },
